@@ -23,5 +23,3 @@ dist-ssr
 *.sw?
 .vercel
 config.bat
-.env
-.env.local
